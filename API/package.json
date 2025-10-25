@@ -1,0 +1,19 @@
+{
+    "name": "Minha primeira API em node.js",
+    "version": "1.0.0",
+    "description": "",
+       "main": "index.js",
+    "scripts": {
+        "start": "nodemon server",
+        "test": ""
+    },
+    "keywords": [],
+    "author": "Ezequiel",
+    "license": "",
+    "dependencies": {
+        "body-parser": "1.19.0",
+        "config": "3.2.3",
+        "express": "4.17.1",
+        "nodemon": "^1.19.4"
+    }
+}
